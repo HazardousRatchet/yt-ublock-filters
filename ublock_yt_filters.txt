@@ -1,6 +1,6 @@
 # YouTube Ublock Filters, removes shorts, news, extra advertizments, etc
 
-# This filter can break some additional menus that may or may not be useful to you. 
+# This filter can break some additional menus that may or may not be useful to you. (Mainly pop-out windows like channel descriptions)
 # www.youtube.com##.opened
 
 www.youtube.com##ytd-rich-section-renderer.ytd-rich-grid-renderer.style-scope
