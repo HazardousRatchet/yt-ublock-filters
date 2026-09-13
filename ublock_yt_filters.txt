@@ -1,7 +1,7 @@
 # YouTube Ublock Filters, removes shorts, news, extra advertizments, etc
 
 # This filter can break some additional menus that may or may not be useful to you. (Mainly pop-out windows like channel descriptions)
-# www.youtube.com##.opened
+www.youtube.com##.opened
 
 www.youtube.com##ytd-rich-section-renderer.ytd-rich-grid-renderer.style-scope
 www.youtube.com##ytd-reel-shelf-renderer.ytd-item-section-renderer.style-scope
@@ -13,3 +13,6 @@ www.youtube.com###big-yoodle
 www.youtube.com##ytd-reel-shelf-renderer.ytd-watch-next-secondary-results-renderer.style-scope
 www.youtube.com##.ytd-item-section-renderer.ytGridShelfViewModelGridShelfRow
 www.youtube.com##.yt-shelf-header-layout--disable-horizontal-padding.yt-shelf-header-layout
+
+# Removes the "Ask YouTube" button in the search bar.
+www.youtube.com##.ytSpecButtonViewModelHost > .ytSpecButtonShapeNextHost
