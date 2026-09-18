@@ -12,7 +12,3 @@ www.youtube.com###big-yoodle
 www.youtube.com##.ytd-item-section-renderer.ytGridShelfViewModelGridShelfRow
 www.youtube.com##.yt-shelf-header-layout--disable-horizontal-padding
 www.youtube.com##[href="https://tv.youtube.com/learn/nflsundayticket"]
-
-
-# Removes the "Ask YouTube" button in the search bar.
-www.youtube.com##.ytSpecButtonViewModelHost > .ytSpecButtonShapeNextHost
